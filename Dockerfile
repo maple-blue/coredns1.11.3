@@ -1,1 +1,1 @@
-From registry.k8s.io/coredns:v1.11.3
+From registry.k8s.io/coredns/coredns:v1.11.3
