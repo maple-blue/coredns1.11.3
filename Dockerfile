@@ -1,0 +1,1 @@
+From registry.k8s.io/coredns:v1.11.3
